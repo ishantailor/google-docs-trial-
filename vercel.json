@@ -1,6 +1,7 @@
 {
   "framework": null,
   "buildCommand": "npm run build",
+  "outputDirectory": ".",
   "functions": {
     "api/ws.js": { "maxDuration": 300 },
     "api/document.js": { "maxDuration": 30 }
